@@ -1,0 +1,12 @@
+{
+  "name": "clankerops-skills-marketplace",
+  "private": true,
+  "description": "Agent plugins maintained by the clankerops organization",
+  "pi": {
+    "skills": [
+      "./plugins/authoring/skills",
+      "./plugins/daily/skills",
+      "./plugins/rca-suite/skills"
+    ]
+  }
+}

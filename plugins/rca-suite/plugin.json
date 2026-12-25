@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rca-suite",
+  "version": "1.0.1",
+  "license": "MIT",
+  "description": "Root cause analysis: an investigation spine, a technique library, evidence reduction scripts, and postmortem and problem-record templates.",
+  "extensions": {
+    "io.github.clankerops": {
+      "category": "Operations"
+    }
+  }
+}

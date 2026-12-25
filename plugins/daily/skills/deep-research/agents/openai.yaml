@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Research"
+  short_description: "Research deeply with verified, cited sources"
+  default_prompt: "Use $deep-research to investigate this topic thoroughly and produce a verified, cited report."

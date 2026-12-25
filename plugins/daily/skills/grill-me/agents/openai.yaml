@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grill Me"
+  short_description: "Adaptive one-question thought elicitation"
+  default_prompt: "Use $grill-me to help me clarify my thinking about this topic, one question at a time."

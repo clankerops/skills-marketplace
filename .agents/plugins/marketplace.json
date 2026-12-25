@@ -1,0 +1,44 @@
+{
+  "name": "clankerops",
+  "interface": {
+    "displayName": "clankerops"
+  },
+  "plugins": [
+    {
+      "name": "authoring",
+      "source": {
+        "source": "local",
+        "path": "./plugins/authoring"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "daily",
+      "source": {
+        "source": "local",
+        "path": "./plugins/daily"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rca-suite",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rca-suite"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Operations"
+    }
+  ]
+}

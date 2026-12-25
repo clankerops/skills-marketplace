@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "daily",
+  "version": "4.0.0",
+  "license": "MIT",
+  "description": "Everyday skills for working with agents: questioning, research, scope discipline, and briefings.",
+  "extensions": {
+    "io.github.clankerops": {
+      "category": "Productivity"
+    }
+  }
+}

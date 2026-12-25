@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "authoring",
+  "version": "2.0.2",
+  "license": "MIT",
+  "description": "Build new skills.",
+  "extensions": {
+    "io.github.clankerops": {
+      "category": "Developer Tools"
+    }
+  }
+}

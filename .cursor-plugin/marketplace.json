@@ -1,0 +1,35 @@
+{
+  "name": "clankerops",
+  "owner": {
+    "name": "clankerops"
+  },
+  "metadata": {
+    "description": "Agent plugins maintained by the clankerops organization"
+  },
+  "plugins": [
+    {
+      "name": "authoring",
+      "source": "./plugins/authoring",
+      "description": "Build new skills.",
+      "version": "2.0.2",
+      "category": "Developer Tools",
+      "license": "MIT"
+    },
+    {
+      "name": "daily",
+      "source": "./plugins/daily",
+      "description": "Everyday skills for working with agents: questioning, research, scope discipline, and briefings.",
+      "version": "4.0.0",
+      "category": "Productivity",
+      "license": "MIT"
+    },
+    {
+      "name": "rca-suite",
+      "source": "./plugins/rca-suite",
+      "description": "Root cause analysis: an investigation spine, a technique library, evidence reduction scripts, and postmortem and problem-record templates.",
+      "version": "1.0.1",
+      "category": "Operations",
+      "license": "MIT"
+    }
+  ]
+}
